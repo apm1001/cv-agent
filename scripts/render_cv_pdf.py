@@ -321,7 +321,7 @@ if __name__ == "__main__":
     args = parse_args()
     input_path, output_path = resolve_paths(args)
 
-    for font_size, line_height in [(10.0, 12.0), (9.8, 11.8), (9.6, 11.6), (9.4, 11.4), (9.2, 11.1), (9.0, 10.9), (8.8, 10.6)]:
+    for font_size, line_height in [(10.0, 12.0), (9.8, 11.8), (9.6, 11.6), (9.4, 11.4), (9.2, 11.1), (9.0, 10.9), (8.8, 10.6), (8.6, 10.3), (8.4, 10.1)]:
         pages = render(input_path, output_path, font_size_base=font_size, leading=line_height)
         if pages <= 1:
             break
