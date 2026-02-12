@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local/private candidate data
+context/experience.md
+context/experience.local.md
+icons/links.local.txt
+
+# Generated artifacts
+output/*.pdf
+output/*.md
+!output/.gitkeep

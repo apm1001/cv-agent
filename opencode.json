@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "cv",
+  "agent": {
+    "cv": {
+      "mode": "primary",
+      "description": "Generates ATS CVs from JD and verified experience",
+      "prompt": "{file:./prompts/cv-writer.txt}",
+      "permission": {
+        "task": {
+          "*": "deny",
+          "cv-fact-reviewer": "allow"
+        }
+      }
+    },
+    "cv-fact-reviewer": {
+      "description": "Reviews CV drafts for factual accuracy and JD alignment before PDF render",
+      "mode": "subagent",
+      "prompt": "{file:./prompts/cv-fact-reviewer.txt}",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "bash": false
+      }
+    }
+  }
+}
